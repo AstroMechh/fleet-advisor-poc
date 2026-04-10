@@ -1,0 +1,59 @@
+[
+  {
+    "locations": [
+      "Mexico city",
+      "zacatecas"
+    ],
+    "fleetSize": 10,
+    "cities": [
+      {
+        "city": "Mexico City",
+        "condition": "few clouds",
+        "icon": "02d",
+        "tempMin": 16,
+        "tempMax": 26,
+        "windSpeed": 16,
+        "commRisk": "Low",
+        "routeRisk": "Low"
+      },
+      {
+        "city": "Zacatecas",
+        "condition": "clear sky",
+        "icon": "01d",
+        "tempMin": 9,
+        "tempMax": 26,
+        "windSpeed": 24,
+        "commRisk": "Low",
+        "routeRisk": "Low"
+      }
+    ],
+    "combinedScore": 0,
+    "riskLevel": "Low",
+    "investmentUsd": 2000,
+    "id": "135081fc-fc93-41fe-9788-6f79ce2e8fc2",
+    "createdAt": "2026-04-10T18:10:35.999Z"
+  },
+  {
+    "locations": [
+      "Mexico city"
+    ],
+    "fleetSize": 10,
+    "cities": [
+      {
+        "city": "Mexico City",
+        "condition": "few clouds",
+        "icon": "02d",
+        "tempMin": 16,
+        "tempMax": 26,
+        "windSpeed": 16,
+        "commRisk": "Low",
+        "routeRisk": "Low"
+      }
+    ],
+    "combinedScore": 0,
+    "riskLevel": "Low",
+    "investmentUsd": 2000,
+    "id": "0a5c9807-5465-455f-9e57-4e46c71d2659",
+    "createdAt": "2026-04-10T18:09:42.378Z"
+  }
+]
